@@ -22,10 +22,10 @@
         <label for="doctorName">Doctor 👨‍⚕️:</label>
         <select id="doctorName" name="doctorName" required>
             <option value="">-- Select Doctor --</option>
-            <option value="Dr. Smith">Dr. Smith</option>
-            <option value="Dr. Brown">Dr. Brown</option>
-            <option value="Dr. Lee">Dr. Lee</option>
-            <option value="Dr. Patel">Dr. Patel</option>
+            <option value="Dr. Smith">Dr.Smith</option>
+            <option value="Dr. Brown">Dr.Brown</option>
+            <option value="Dr. Lee">Dr.Lee</option>
+            <option value="Dr. Patel">Dr.Patel</option>
         </select><br><br>
 
         <label for="appointmentDate">Appointment Date 📅:</label>
